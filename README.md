@@ -1,3 +1,7 @@
+Rust重构版本：https://github.com/malaohu/forsaken-mail-rs
+
+
+
 Forsaken-Mail
 ==============
 即收即毁的临时邮件服务
